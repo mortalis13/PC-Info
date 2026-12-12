@@ -9,3 +9,7 @@ false
 --Disable updates
 copy 'distribution' folder to the Firefox installation directory,
 the policies.json file sets the 'DisableAppUpdate' to true
+
+--Google in classic mode (without AI)
+New search engine
+URL: https://google.com/search?q=%s&udm=14
