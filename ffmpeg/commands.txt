@@ -130,3 +130,6 @@ ffprobe -v quiet -print_format json -show_format -show_streams "input.mp4"
 
 -- play with embedded default subtitles and amplified volume
 ffplay -vf subtitles=filename=input.mkv -af "volume=5" input.mkv
+
+-- download a playlist/stream
+fm -i https://host/playlist.m3u8 -c copy "output.mp4"
